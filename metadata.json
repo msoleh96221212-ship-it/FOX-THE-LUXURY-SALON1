@@ -1,0 +1,6 @@
+{
+  "name": "FOX — The Luxury Salon | Srinagar, Kashmir",
+  "description": "Kashmir's premier luxury unisex destination for bespoke hair artistry, bridal couture, Skeyndor skin rejuvenation, and private hijabi-friendly suites across Sanat Nagar, Lal Bazar, and Sonwar Bagh.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
